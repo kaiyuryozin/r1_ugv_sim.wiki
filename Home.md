@@ -8,7 +8,6 @@ Welcome to the r1_ugv_sim wiki!　日本語翻訳ページ
 * `r1_teleop` - Xboxコントローラー用のシンプルなTeleopノード。Gazeboのローバーを動かしてダイナミックスプロッド/スキッドステアコントローラーをテストすることができます。teleopノードとJoyを起動してコントローラーから読み込む
 ```
 catkinワークスペースが構築されたら、次のいずれかを実行してモデルを表示します。
-```
-roslaunch r1_description display.launch
-roslaunch r1_gazebo gazebo.launch
-```
+
+`roslaunch r1_description display.launch`  
+`roslaunch r1_gazebo gazebo.launch`
