@@ -1,4 +1,4 @@
-Welcome to the r1_ugv_sim wiki!　日本語翻訳ページ
+[Welcome to the r1_ugv_sim wiki](https://github.com/aionrobotics/r1_ugv_sim)　日本語翻訳ページ
 
 ![](https://blog-imgs-122.fc2.com/k/a/i/kaiyuryozin/1536563441vaVGp8FyJEFYHIS1536563440.gif)
 
