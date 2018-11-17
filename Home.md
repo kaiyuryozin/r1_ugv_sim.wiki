@@ -13,7 +13,7 @@
 * `r1_gazebo` - Gazeboのローバーのskid-steerコントローラとその他のダイナミクスプロパティを定義する.gazebo設定ファイルGazeboのローバーを起動するGazebo起動ファイル（WillowGarageの世界では...最初に読み込むには時間がかかる 打ち上げ）
 * `r1_teleop` - Xboxコントローラー用のシンプルなTeleopノード。Gazeboのローバーを動かしてダイナミックスプロッド/スキッドステアコントローラーをテストすることができます。
 teleopノードとJoyを起動してコントローラーから読み込む
-```
+
 catkinワークスペースが構築されたら、次のいずれかを実行してモデルを表示します。
 
 `roslaunch r1_description display.launch`  
